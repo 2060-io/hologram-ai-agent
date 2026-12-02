@@ -169,12 +169,12 @@ Below is a summary of the environment variables required by each component. All 
 
 ### 📦 Vs-Agent (via `vs-agent-chart`)
 
-The VS Agent is the `vs-agent-chart` dependency (VS Agent v2, chart and image `v2.0.0-dev.105`), configured in the `vs-agent-chart` section of `values.yaml`. Its chart turns these values into the agent environment; see the vs-agent chart README for the full list.
+The VS Agent is the `vs-agent-chart` dependency (VS Agent v2, chart and image `v2.0.0`), configured in the `vs-agent-chart` section of `values.yaml`. Its chart turns these values into the agent environment; see the vs-agent chart README for the full list.
 
 | Value                     | Agent env                    | Description |
 | ------------------------- | ---------------------------- | ----------- |
 | `name`                    | —                            | Service name; the chatbot reaches the Admin API at `http://<name>:3000` |
-| `image.tag`               | —                            | Pinned VS Agent image tag (`v2.0.0-dev.105`) |
+| `image.tag`               | —                            | Pinned VS Agent image tag (`v2.0.0`) |
 | `eventsWebhookUrl`        | `EVENTS_WEBHOOK_URL`         | Events webhook: `http://<nameOverride>-chatbot:<chatbot.service.port>/events` |
 | `adminApiAuthMode`        | `ADMIN_API_AUTH_MODE`        | `internal`: the Admin API serves trusted networks only |
 | `adminApiTrustedNetworks` | `ADMIN_API_TRUSTED_NETWORKS` | Must include the pod CIDR, since the chatbot calls the Admin API from another pod. Never publish an ingress to the admin port |

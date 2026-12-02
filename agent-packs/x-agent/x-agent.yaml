@@ -115,7 +115,7 @@ vs-agent-chart:
   name: x-agent-vsa
   image:
     repository: veranalabs/vs-agent
-    tag: v2.0.0-dev.105
+    tag: v2.0.0
   eventsWebhookUrl: http://x-agent-chatbot:3003/events
   adminApiAuthMode: internal
   adminApiTrustedNetworks: "127.0.0.0/8,::1/128,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
