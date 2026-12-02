@@ -140,7 +140,7 @@ vs-agent-chart:
   name: vs-agent
   image:
     repository: veranalabs/vs-agent
-    tag: v2.0.0-dev.105
+    tag: v2.0.0
   # Events webhook (VS Agent v2): every event is POSTed to this URL. The chatbot serves it at
   # /events on its Service, named "<nameOverride>-chatbot" on chatbot.service.port.
   eventsWebhookUrl: http://hologram-welcome-ai-agent-chatbot:3003/events
